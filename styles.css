@@ -1,0 +1,22 @@
+.container{
+    margin: 30px;
+    background-color: greenyellow;
+    border: 4px solidgreen;
+    padding: 40px;
+    border-radius: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 500px;
+}
+body{
+    background: #fce803;
+    background: greenyellow;
+
+}
+img{
+    width: 250px;
+    margin: auto;
+}
+
+h1{
+    text-align: center;
+}
